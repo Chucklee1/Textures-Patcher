@@ -154,6 +154,11 @@ public final class PatchConditions {
         return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_GT_COPPER_ITEM);
     }
 
+    public static boolean shouldPatchSpecialBlockInventoryTextures() {
+        Minecraft mc = Minecraft.getMinecraft();
+        return mc != null && isFlagEnabled(mc, PackMetaReader.FLAG_SPECIAL_BLOCK_INVENTORY);
+    }
+
     public static boolean isTextureAvailable(ResourceLocation texture) {
         Minecraft mc = Minecraft.getMinecraft();
         return mc != null && texture != null && isTextureAvailable(mc, texture);
@@ -213,6 +218,10 @@ public final class PatchConditions {
                 }
             } else if (PackMetaReader.FLAG_GT_COPPER_ITEM.equals(flagName)) {
                 if (meta.enableSeparateGTCopperItemTextures) {
+                    return true;
+                }
+            } else if (PackMetaReader.FLAG_SPECIAL_BLOCK_INVENTORY.equals(flagName)) {
+                if (meta.enableSpecialBlockInventoryTextures) {
                     return true;
                 }
             }

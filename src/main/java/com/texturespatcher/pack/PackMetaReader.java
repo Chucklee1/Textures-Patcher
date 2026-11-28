@@ -31,6 +31,7 @@ public final class PackMetaReader {
     public static final String FLAG_FORESTRY_HONEY_DROP = "enableSeparateForestryHoneyDropTextures";
     public static final String FLAG_SPAWN_EGG = "enableSeparateSpawnEggTextures";
     public static final String FLAG_GT_COPPER_ITEM = "enableSeparateGTCopperItemTextures";
+    public static final String FLAG_SPECIAL_BLOCK_INVENTORY = "enableSpecialBlockInventoryTextures";
 
     private static final String META_NAME = "pack.mcmeta";
 
@@ -64,7 +65,8 @@ public final class PackMetaReader {
             readFlag(flags, FLAG_FORESTRY_ELECTRON_TUBE),
             readFlag(flags, FLAG_FORESTRY_HONEY_DROP),
             readFlag(flags, FLAG_SPAWN_EGG),
-            readFlag(flags, FLAG_GT_COPPER_ITEM));
+            readFlag(flags, FLAG_GT_COPPER_ITEM),
+            readFlag(flags, FLAG_SPECIAL_BLOCK_INVENTORY));
         return meta.isEmpty() ? null : meta;
     }
 

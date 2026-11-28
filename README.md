@@ -36,6 +36,13 @@
 | Galacticraft | 氧气供给机 | machine_sealer_inactive.png<br>运行时：<br>machine_sealer_active.png | 使用 machine_sealer 的面 | enableTexturesPatcherBlocks |
 | Galacticraft | NASA 工程台 | workbench_nasa_bottom.png | 底面 | enableTexturesPatcherBlocks |
 
+### 其他实现的特殊补丁
+
+| 模组 | 方块 / 物品 | 效果 | 材质名称 | 开关 |
+| --- | --- | --- | --- | --- |
+| Galacticraft | 奶酪块 | 把奶酪块的物品栏中的材质独立为贴图而非方块 | cheese_block.png | enableSpecialBlockInventoryTextures |
+
+
 ---
 
 开启方式：
@@ -101,7 +108,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 
 ---
 
-Currently implemented patches:
+### Currently implemented patches:
 
 | Mod | Block/Item&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Face replaced | Toggle |
 | --- | --- | --- | --- | --- |
@@ -126,6 +133,13 @@ Currently implemented patches:
 | Galacticraft | Fuel Loader | machine_fuelloader_0.png ~ machine_fuelloader_9.png<br>(shown according to the stored fuel ratio of the machine's capacity) | Front | enableTexturesPatcherBlocks |
 | Galacticraft | Oxygen Sealer | machine_sealer_inactive.png<br>While running:<br>machine_sealer_active.png | Faces using machine_sealer | enableTexturesPatcherBlocks |
 | Galacticraft | NASA Workbench | workbench_nasa_bottom.png | Bottom | enableTexturesPatcherBlocks |
+
+### Other special implemented patches
+
+| Mod | Block/Item | Effect&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Toggle |
+| --- | --- | --- | --- | --- |
+| Galacticraft | Block of Cheese | Make Block of Cheese texture in Inventory to a separate texture instead of block style | cheese_block.png | enableSpecialBlockInventoryTextures |
+
 
 ---
 

@@ -9,6 +9,7 @@
     "MixinAEBaseBlock",
     "MixinBaseBlockRender",
     "MixinBlock",
+    "MixinBlockCheese",
     "MixinBlockFuelLoader",
     "MixinBlockJukebox",
     "MixinBlockMachine",
@@ -21,13 +22,16 @@
     "MixinBlockVibrationChamber",
     "MixinGalacticraftMachineTiles",
     "MixinItem",
+    "MixinItemBlock",
     "MixinItemCircuitBoard",
     "MixinItemForestryMultiPass",
     "MixinItemMonsterPlacer",
     "MixinItemOverlay",
+    "MixinItemRenderer",
     "MixinItemSpawnEggVN",
     "MixinMetaGeneratedItem",
-    "MixinMetaGeneratedItemX32"
+    "MixinMetaGeneratedItemX32",
+    "MixinRenderItem"
   ],
   "server": [],
   "injectors": {
