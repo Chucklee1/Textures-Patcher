@@ -16,10 +16,12 @@ public final class PackMeta {
 
     public final boolean enableSpecialBlockInventoryTextures;
 
+    public final boolean enableSeparateEnchantedBookTextures;
+
     public PackMeta(boolean enableTexturesPatcherBlocks, boolean enableSeparateForestryCircuitBoardTextures,
         boolean enableSeparateForestryElectronTubeTextures, boolean enableSeparateForestryHoneyDropTextures,
         boolean enableSeparateSpawnEggTextures, boolean enableSeparateGTCopperItemTextures,
-        boolean enableSpecialBlockInventoryTextures) {
+        boolean enableSpecialBlockInventoryTextures, boolean enableSeparateEnchantedBookTextures) {
         this.enableTexturesPatcherBlocks = enableTexturesPatcherBlocks;
         this.enableSeparateForestryCircuitBoardTextures = enableSeparateForestryCircuitBoardTextures;
         this.enableSeparateForestryElectronTubeTextures = enableSeparateForestryElectronTubeTextures;
@@ -27,6 +29,7 @@ public final class PackMeta {
         this.enableSeparateSpawnEggTextures = enableSeparateSpawnEggTextures;
         this.enableSeparateGTCopperItemTextures = enableSeparateGTCopperItemTextures;
         this.enableSpecialBlockInventoryTextures = enableSpecialBlockInventoryTextures;
+        this.enableSeparateEnchantedBookTextures = enableSeparateEnchantedBookTextures;
     }
 
     // no flag is turned on
@@ -36,7 +39,8 @@ public final class PackMeta {
             && !this.enableSeparateForestryHoneyDropTextures
             && !this.enableSeparateSpawnEggTextures
             && !this.enableSeparateGTCopperItemTextures
-            && !this.enableSpecialBlockInventoryTextures;
+            && !this.enableSpecialBlockInventoryTextures
+            && !this.enableSeparateEnchantedBookTextures;
     }
 
     @Override
@@ -48,6 +52,7 @@ public final class PackMeta {
             + ", enableSeparateSpawnEggTextures=" + this.enableSeparateSpawnEggTextures
             + ", enableSeparateGTCopperItemTextures=" + this.enableSeparateGTCopperItemTextures
             + ", enableSpecialBlockInventoryTextures=" + this.enableSpecialBlockInventoryTextures
+            + ", enableSeparateEnchantedBookTextures=" + this.enableSeparateEnchantedBookTextures
             + '}';
     }
 }

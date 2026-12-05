@@ -12,7 +12,7 @@
 
 ### 当前实现的补丁：
 
-| 模组 | 方块/物品&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | 材质名称 | 具体替换面 | 开关 |
+| 模组 | 方块 / 物品&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | 材质名称 | 具体替换面 | 开关 |
 | --- | --- | --- | --- | --- |
 | 原版 | 唱片机 | jukebox_bottom.png | 底面 | enableTexturesPatcherBlocks |
 | 原版 | 蝙蝠刷怪蛋<br>烈焰人刷怪蛋<br>洞穴蜘蛛刷怪蛋<br>鸡刷怪蛋<br>牛刷怪蛋<br>苦力怕刷怪蛋<br>末影人刷怪蛋<br>恶魂刷怪蛋<br>马刷怪蛋<br>岩浆怪刷怪蛋<br>哞菇刷怪蛋<br>豹猫刷怪蛋<br>猪刷怪蛋<br>羊刷怪蛋<br>蠹虫刷怪蛋<br>骷髅刷怪蛋<br>史莱姆刷怪蛋<br>蜘蛛刷怪蛋<br>鱿鱼刷怪蛋<br>村民刷怪蛋<br>女巫刷怪蛋<br>狼刷怪蛋<br>僵尸猪人刷怪蛋<br>僵尸刷怪蛋 | bat_spawn_egg.png<br>blaze_spawn_egg.png<br>cave_spider_spawn_egg.png<br>chicken_spawn_egg.png<br>cow_spawn_egg.png<br>creeper_spawn_egg.png<br>enderman_spawn_egg.png<br>ghast_spawn_egg.png<br>horse_spawn_egg.png<br>magma_cube_spawn_egg.png<br>mooshroom_spawn_egg.png<br>ocelot_spawn_egg.png<br>pig_spawn_egg.png<br>sheep_spawn_egg.png<br>silverfish_spawn_egg.png<br>skeleton_spawn_egg.png<br>slime_spawn_egg.png<br>spider_spawn_egg.png<br>squid_spawn_egg.png<br>villager_spawn_egg.png<br>witch_spawn_egg.png<br>wolf_spawn_egg.png<br>zombified_piglin_spawn_egg.png<br>zombie_spawn_egg.png | / | enableSeparateSpawnEggTextures |
@@ -21,6 +21,7 @@
 | Witchery | 村民刷怪蛋 | witchery_villager_spawn_egg.png | / | enableSeparateSpawnEggTextures |
 | Hardcore Ender Expansion　| 末影人刷怪蛋 | hee_enderman_spawn_egg.png | / | enableSeparateSpawnEggTextures |
 | Villiage Names | 守卫者刷怪蛋<br>远古守卫者刷怪蛋 | villiage_names_guardian_spawn_egg.png<br>villiage_names_elder_guardian_spawn_egg.png | / | enableSeparateSpawnEggTextures |
+| 原版 | 水下速掘附魔书<br>水下呼吸附魔书<br>爆炸保护附魔书<br>火焰保护附魔书<br>弹射物保护附魔书<br>摔落保护附魔书<br>荆棘附魔书<br>保护附魔书<br><br>火矢附魔书<br>无限附魔书<br>冲击附魔书<br>力量附魔书<br><br>击退附魔书<br>抢夺附魔书<br>锋利附魔书<br>亡灵杀手附魔书<br>节肢杀手附魔书<br>火焰附加附魔书<br><br>海之眷顾附魔书<br>铒钓附魔书<br><br>精准采集附魔书<br>时运附魔书<br>效率附魔书<br><br>耐久附魔书<br> | book_enchanted_aqua_affinity.png<br>book_enchanted_respiration.png<br>book_enchanted_blast_protection.png<br>book_enchanted_fire_protection.png<br>book_enchanted_projectile_protection.png<br>book_enchanted_feather_falling.png<br>book_enchanted_thorns.png<br>book_enchanted_protection.png<br><br>book_enchanted_flame.png<br>book_enchanted_infinity.png<br>book_enchanted_punch.png<br>book_enchanted_power.png<br><br>book_enchanted_knockback.png<br>book_enchanted_looting.png<br>book_enchanted_sharpness.png<br>book_enchanted_smite.png<br>book_enchanted_bane_of_arthropods.png<br>book_enchanted_fire_aspect.png<br><br>book_enchanted_luck_of_the_sea.png<br>book_enchanted_lure.png<br><br>book_enchanted_silk_touch.png<br>book_enchanted_fortune.png<br>book_enchanted_efficiency.png<br><br>book_enchanted_unbreaking.png | / | enableSeparateEnchantedBookTextures
 | AE2 | 谐振仓 | BlockVibrationChamberTop.png <br>运行时：BlockVibrationChamberTopOn.png<br>BlockVibrationChamberBackOn.png | 顶面<br> 背面 | enableTexturesPatcherBlocks |
 | Forestry | 小型电子板<br>中型电子板<br>大型电子板<br>先进电子板 | circuitBoard_basic.png<br>circuitBoard_enhanced.png<br>circuitBoard_refined.png<br>circuitBoard_intricate.png | / | enableSeparateForestryCircuitBoardTextures |
 | Forestry | 铜电子管<br>锡电子管<br>青铜电子管<br>铁电子管<br>金电子管<br>钻石电子管<br>黑曜石电子管<br>烈焰电子管<br>橡胶电子管<br>绿宝石电子管<br>磷灰石电子管<br>青金石电子管<br>末影电子管<br>铀电子管 | electronTube_copper.png<br>electronTube_tin.png<br>electronTube_bronze.png<br>electronTube_iron.png<br>electronTube_gold.png<br>electronTube_diamond.png<br>electronTube_obsidian.png<br>electronTube_blaze.png<br>electronTube_rubber.png<br>electronTube_emerald.png<br>electronTube_apatite.png<br>electronTube_lapis.png<br>electronTube_ender.png<br>electronTube_uranium.png | / | enableSeparateForestryElectronTubeTextures |
@@ -60,7 +61,10 @@
 >    "enableSeparateForestryElectronTubeTextures": true,
 >    "enableSeparateForestryHoneyDropTextures": true,
 >    "enableSeparateSpawnEggTextures": true,
->    "enableSeparateGTCopperItemTextures": true
+>    "enableSeparateEnchantedBookTextures":true,
+>    "enableSeparateGTCopperItemTextures": true,
+>
+>    "enableSpecialBlockInventoryTextures": true
 >  }
 >}
 >```
@@ -81,6 +85,10 @@
 
 - 所有刷怪蛋材质均放在 `assets/minecraft/textures/items/`，不放在模组路径下。
 - 需要注意：GTNH环境下，末影人刷怪蛋被HardcoreEndExpansion覆写，只有`enderman_spawn_egg.png`游戏内的末影人刷怪蛋将保持原版样式不变化。
+
+### 附魔书的材质修改规则：
+
+- 所有附魔书材质均放在 `assets/minecraft/textures/items/`，不放在模组路径下。
 
 ### GT铜材料的材质修改规则：
 - 注意：GT的铜锭与铜粒的贴图位于`assets/minecraft/textures/items/`而不是GT的文件夹下。
@@ -110,7 +118,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 
 ### Currently implemented patches:
 
-| Mod | Block/Item&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Face replaced | Toggle |
+| Mod | Block/Item&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; | Texture name | Face replaced | Toggle |
 | --- | --- | --- | --- | --- |
 | Vanilla | Jukebox | jukebox_bottom.png | Bottom | enableTexturesPatcherBlocks |
 | Vanilla | Bat Spawn Egg<br>Blaze Spawn Egg<br>Cave Spider Spawn Egg<br>Chicken Spawn Egg<br>Cow Spawn Egg<br>Creeper Spawn Egg<br>Enderman Spawn Egg<br>Ghast Spawn Egg<br>Horse Spawn Egg<br>Magma Cube Spawn Egg<br>Mooshroom Spawn Egg<br>Ocelot Spawn Egg<br>Pig Spawn Egg<br>Sheep Spawn Egg<br>Silverfish Spawn Egg<br>Skeleton Spawn Egg<br>Slime Spawn Egg<br>Spider Spawn Egg<br>Squid Spawn Egg<br>Villager Spawn Egg<br>Witch Spawn Egg<br>Wolf Spawn Egg<br>Zombified Piglin Spawn Egg<br>Zombie Spawn Egg | bat_spawn_egg.png<br>blaze_spawn_egg.png<br>cave_spider_spawn_egg.png<br>chicken_spawn_egg.png<br>cow_spawn_egg.png<br>creeper_spawn_egg.png<br>enderman_spawn_egg.png<br>ghast_spawn_egg.png<br>horse_spawn_egg.png<br>magma_cube_spawn_egg.png<br>mooshroom_spawn_egg.png<br>ocelot_spawn_egg.png<br>pig_spawn_egg.png<br>sheep_spawn_egg.png<br>silverfish_spawn_egg.png<br>skeleton_spawn_egg.png<br>slime_spawn_egg.png<br>spider_spawn_egg.png<br>squid_spawn_egg.png<br>villager_spawn_egg.png<br>witch_spawn_egg.png<br>wolf_spawn_egg.png<br>zombified_piglin_spawn_egg.png<br>zombie_spawn_egg.png | / | enableSeparateSpawnEggTextures |
@@ -119,6 +127,7 @@ This mod **ships no textures**. It pulls textures from your resource pack to app
 | Witchery | Villager Spawn Egg | witchery_villager_spawn_egg.png | / | enableSeparateSpawnEggTextures |
 | Hardcore Ender Expansion | Enderman Spawn Egg | hee_enderman_spawn_egg.png | / | enableSeparateSpawnEggTextures |
 | Villiage Names | Guardian Spawn Egg<br>Elder Guardian Spawn Egg | villiage_names_guardian_spawn_egg.png<br>villiage_names_elder_guardian_spawn_egg.png | / | enableSeparateSpawnEggTextures |
+| Vanilla | Enchanted Book: Aqua Affinity<br>Enchanted Book: Respiration<br>Enchanted Book: Blast Protection<br>Enchanted Book: Fire Protection<br>Enchanted Book: Projectile Protection<br>Enchanted Book: Feather Falling<br>Enchanted Book: Thorns<br>Enchanted Book: Protection<br><br>Enchanetd Book: Flame<br>Enchanted Book: Infinity<br>Enchanted Book: Punch<br>Enchanted Book: Power<br><br>Enchanted Book: Knockback<br>Enchanted Book: Looting<br>Enchanted Book: Sharpness<br>Enchanted Book: Smite<br>Enchanted Book: Bane of Arthropods<br>Enchanted Book: Fire Aspect<br><br>Enchanted Book: Luck of the Sea<br>Enchanted Book: Lure<br><br>Enchanted Book: Silk Touch<br>Enchanted Book: Fortune<br>Enchanted Book: Efficiency<br><br>Enchanted Book: Unbreaking<br> | book_enchanted_aqua_affinity.png<br>book_enchanted_respiration.png<br>book_enchanted_blast_protection.png<br>book_enchanted_fire_protection.png<br>book_enchanted_projectile_protection.png<br>book_enchanted_feather_falling.png<br>book_enchanted_thorns.png<br>book_enchanted_protection.png<br><br>book_enchanted_flame.png<br>book_enchanted_infinity.png<br>book_enchanted_punch.png<br>book_enchanted_power.png<br><br>book_enchanted_knockback.png<br>book_enchanted_looting.png<br>book_enchanted_sharpness.png<br>book_enchanted_smite.png<br>book_enchanted_bane_of_arthropods.png<br>book_enchanted_fire_aspect.png<br><br>book_enchanted_luck_of_the_sea.png<br>book_enchanted_lure.png<br><br>book_enchanted_silk_touch.png<br>book_enchanted_fortune.png<br>book_enchanted_efficiency.png<br><br>book_enchanted_unbreaking.png | / | enableSeparateEnchantedBookTextures
 | AE2 | Vibration Chamber | BlockVibrationChamberTop.png <br>While running: BlockVibrationChamberTopOn.png<br>BlockVibrationChamberBackOn.png | Top<br>Back | enableTexturesPatcherBlocks |
 | Forestry | Basic Circuit Board<br>Enhanced Circuit Board<br>Refined Circuit Board<br>Intricate Circuit Board | circuitBoard_basic.png<br>circuitBoard_enhanced.png<br>circuitBoard_refined.png<br>circuitBoard_intricate.png | / | enableSeparateForestryCircuitBoardTextures |
 | Forestry | Copper Electron Tube<br>Tin Electron Tube<br>Bronze Electron Tube<br>Iron Electron Tube<br>Golden Electron Tube<br>Diamantine Electron Tube<br>Obsidian Electron Tube<br>Blazing Electron Tube<br>Rubberised Electron Tube<br>Emerald Electron Tube<br>Apatine Electron Tube<br>Lapis Electron Tube<br>Ender Electron Tube<br>Uranium238 Electron Tube | electronTube_copper.png<br>electronTube_tin.png<br>electronTube_bronze.png<br>electronTube_iron.png<br>electronTube_gold.png<br>electronTube_diamond.png<br>electronTube_obsidian.png<br>electronTube_blaze.png<br>electronTube_rubber.png<br>electronTube_emerald.png<br>electronTube_apatite.png<br>electronTube_lapis.png<br>electronTube_ender.png<br>electronTube_uranium.png | / | enableSeparateForestryElectronTubeTextures |
@@ -158,7 +167,10 @@ How to enable:
 >    "enableSeparateForestryElectronTubeTextures": true,
 >    "enableSeparateForestryHoneyDropTextures": true,
 >    "enableSeparateSpawnEggTextures": true,
->    "enableSeparateGTCopperItemTextures": true
+>    "enableSeparateEnchantedBookTextures":true,
+>    "enableSeparateGTCopperItemTextures": true,
+>
+>    "enableSpecialBlockInventoryTextures": true
 >  }
 >}
 >```
@@ -179,6 +191,10 @@ Each toggle is independent, so you may include only one of them. When a single t
 
 - All the spawn egg textures goes to `assets/minecraft/textures/items/`, never into a mod path.
 - Note: in GTNH the enderman spawn egg is overridden by Hardcore Ender Expansion, so when only `enderman_spawn_egg.png` is provided, the in-game enderman spawn egg keeps its vanilla appearance and stays unchanged.
+
+### Enchanted book texture rules：
+
+- All the enchanted book textures goes to `assets/minecraft/textures/items/`, never into a mod path.
 
 ### GT copper material items texture rules：
 - Notice: GT copper ingot and copper nugget textures goes to `assets/minecraft/textures/items/`, not into GT's path.
